@@ -69,7 +69,7 @@ run at every load, and draft acceptance was equal or lower, so the gain is not b
 | 16 users | 1.508x | 1.550x | 17,925 to 18,519 | +3.3% |
 | 32 users | 1.493x | 1.529x | 18,893 to 19,417 | +2.8% |
 
-Scored-run history: Nov 12 0.998x · Nov 13 1.006x (Marlin tile fix) · Nov 14 1.036x (pooler split) · Nov 15 1.048x
+Scored-run history: Nov 12 0.998x · Nov 13 1.006x (Marlin tile fix) · Nov 14 1.036x (pooler split, plus one fast-MoE layer) · Nov 15 1.048x
 (unpooler split) · Nov 16 1.041x (8k chunks, dropped) · Nov 17 1.382x (MoE kernel) · Nov 18 1.400x (16k MoE calls,
 cleanup) · Nov 19 1.457x (TP row/column splits).
 
